@@ -1,0 +1,6 @@
+{
+  "name": "PrintOps Manager Pro",
+  "description": "Gestor Integral de Arriendo de Impresoras, Telemetría MPS, Facturación por Clic y Servicio Técnico en Terreno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
